@@ -13,36 +13,6 @@ Hints:
 • Use page.title() to retrieve the page title.  
 • Use page.url() to retrieve the current page URL.  */
 
-
-/* test.only('Launch_RedBus_in_Edge_and_Flipkart_in_WebKit(Multiple Browser Contexts)', async () => {
-
-    // Edge Browser - RedBus
-    let edgeBrowser = await chromium.launch({
-        channel: 'msedge',
-        headless: false
-    });
-
-    let redBusPage = await edgeBrowser.newPage();
-    await redBusPage.goto('https://www.redbus.in');
-
-    console.log('RedBus Title: ' + await redBusPage.title());
-    console.log('RedBus URL: ' + redBusPage.url());
-
-    // WebKit Browser - Flipkart
-    let webkitBrowser = await webkit.launch({
-        headless: false
-    });
-
-    let flipkartPage = await webkitBrowser.newPage();
-    await flipkartPage.goto('https://www.flipkart.com');
-
-    console.log('Flipkart Title: ' + await flipkartPage.title());
-    console.log('Flipkart URL: ' + flipkartPage.url());
-
-    await edgeBrowser.close();
-    await webkitBrowser.close();
-}); */
-
 test('RedBus - Launch in Edge and verify title and URL', async () => {
 
     let browser = await chromium.launch({headless:false,channel:"msedge"}) // waits for the browser to launch
